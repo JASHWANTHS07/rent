@@ -1,14 +1,14 @@
 @import url("https://fonts.googleapis.com/css2?family=Marcellus&family=Figtree:wght@400;500;600&display=swap");
 
 :root {
-  --plaster: #F1F2EE;
-  --paper: #F7F8F5;
-  --ink: #1C2320;
-  --muted: #59635E;
-  --line: #CBD1CB;
-  --brass: #A9874E;
-  --brass-light: #E9DDBF;
-  --plate: #2F5D4A; /* overridden per house */
+  --plaster: #EEF1F1;
+  --paper: #F8F9F9;
+  --ink: #253122;
+  --muted: #576164;
+  --line: #B6BFC1;
+  --brass: #F3A257;
+  --brass-light: #F3A257;
+  --plate: #253122; /* overridden per house */
   --display: "Marcellus", Georgia, serif;
   --body: "Figtree", system-ui, sans-serif;
   --wrap: min(72rem, 100% - 2.5rem);
@@ -55,7 +55,7 @@ p { margin: 0 0 1em; }
   width: 7px; height: 7px;
   margin-top: -3.5px;
   border-radius: 50%;
-  background: radial-gradient(circle at 35% 35%, #F1E6C8, var(--brass) 70%);
+  background: radial-gradient(circle at 35% 35%, #FCE3C2, var(--brass) 70%);
 }
 .plate::before { left: 14px; }
 .plate::after { right: 14px; }
@@ -160,7 +160,7 @@ a.option:hover { border-color: var(--plate); }
 .option.booked .option-price { color: var(--muted); }
 .option-blank {
   display: grid; place-items: center;
-  background: repeating-linear-gradient(-45deg, #E2E5E0 0 12px, #E9ECE7 12px 24px);
+  background: repeating-linear-gradient(-45deg, #E3E8E9 0 12px, #EBEFEF 12px 24px);
 }
 .stamp {
   font-family: var(--display); font-size: clamp(1.6rem, 4vw, 2.2rem); color: #9A3B2E;
@@ -179,7 +179,7 @@ a.option:hover { border-color: var(--plate); }
 .units .num { font-family: var(--display); font-size: 1.4rem; }
 .status { justify-self: end; font-weight: 600; font-size: .95rem; padding: .35rem .85rem; border-radius: 999px; white-space: nowrap; }
 .status.now { background: var(--plate); color: var(--brass-light); }
-.status.soon { background: var(--brass-light); color: #5E4A26; }
+.status.soon { background: var(--brass); color: var(--ink); }
 .status.let { color: var(--muted); border: 1px solid var(--line); }
 .units-note { margin-top: 1.25rem; color: var(--muted); max-width: 62ch; }
 
@@ -234,7 +234,7 @@ a.option:hover { border-color: var(--plate); }
 .btn:hover { background: var(--ink); color: var(--paper); }
 .btn.solid { background: var(--plate); color: #fff; border-color: var(--plate); }
 .contact .btn.solid { background: var(--brass-light); color: var(--plate); border-color: var(--brass-light); }
-.btn.solid:hover { background: var(--ink); border-color: var(--ink); }
+.btn.solid:hover { background: var(--brass); border-color: var(--brass); color: var(--ink); }
 .contact .btn.solid:hover { background: #fff; border-color: #fff; color: var(--plate); }
 .btn.light { color: var(--brass-light); }
 .btn.light:hover { background: var(--brass-light); color: var(--plate); }
