@@ -98,9 +98,8 @@ p { margin: 0 0 1em; }
 .intro { padding-block: clamp(1.5rem, 4vw, 3rem) clamp(3rem, 7vw, 5rem); }
 .intro-grid { display: grid; grid-template-columns: 1.1fr .9fr; gap: clamp(2rem, 6vw, 5.5rem); align-items: center; }
 .intro-text { display: flex; flex-direction: column; align-items: flex-start; gap: 1.5rem; }
-.back-link { color: var(--muted); text-decoration: none; font-size: .95rem; margin-bottom: clamp(1rem, 4vw, 3rem); }
+.back-link { color: var(--muted); text-decoration: none; font-size: .95rem; }
 .back-link:hover { color: var(--ink); text-decoration: underline; }
-.intro .plate { animation: settle .9s cubic-bezier(.2,.7,.2,1) both .15s; }
 .intro-lead { font-size: 1.2rem; color: var(--muted); max-width: 40ch; margin: 0; }
 .intro-price { font-family: var(--display); font-size: 2.4rem; color: var(--plate); margin: 0; line-height: 1; }
 .intro-price small { font-family: var(--body); font-size: 1rem; color: var(--muted); }
@@ -116,7 +115,7 @@ p { margin: 0 0 1em; }
 .facts dl {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(9.5rem, 1fr));
-  margin: 0;
+  margin-block: 0;
   padding-block: 1.75rem;
 }
 .facts div { padding: .4rem 1.25rem; border-left: 1px solid var(--line); }
@@ -136,7 +135,7 @@ p { margin: 0 0 1em; }
   position: absolute; left: .6rem; bottom: .6rem; pointer-events: none;
   background: rgba(15,20,18,.62); color: #fff; font-size: .9rem; padding: .2rem .65rem; border-radius: 999px;
 }
-.tour { display: block; max-width: 100%; max-height: 80vh; margin-bottom: 1.25rem; border-radius: 4px; background: var(--ink); }
+.gallery .tour-tile video { width: 100%; height: 100%; object-fit: cover; background: var(--ink); display: block; }
 
 /* ---------- Options (1BHK / 1RK) ---------- */
 html { scroll-behavior: smooth; }
@@ -158,7 +157,7 @@ a.option:hover .btn { background: var(--ink); color: var(--paper); }
 a.option:hover { border-color: var(--plate); }
 
 .option.booked { color: var(--muted); background: transparent; border-style: dashed; }
-.option.booked .option-price { color: var(--muted); text-decoration: line-through; }
+.option.booked .option-price { color: var(--muted); }
 .option-blank {
   display: grid; place-items: center;
   background: repeating-linear-gradient(-45deg, #E2E5E0 0 12px, #E9ECE7 12px 24px);
@@ -284,6 +283,8 @@ footer .wrap { display: flex; justify-content: space-between; flex-wrap: wrap; g
   .callbar a + a { background: transparent; color: var(--ink); border: 1px solid var(--ink); }
   body:has(.callbar) { padding-bottom: 4.5rem; }
   .facts div { border-left: 0; padding-left: 0; }
+  .facts dl { grid-template-columns: 1fr 1fr; row-gap: 1rem; }
+  .facts dd, .facts .rent dd { font-size: 1.3rem; }
   .plate { padding: 1.1rem 2rem 1rem; }
 }
 

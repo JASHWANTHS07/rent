@@ -1,5 +1,5 @@
 // Gallery: hide photo slots whose file doesn't exist yet, open photos in a lightbox.
-const figs = [...document.querySelectorAll('.gallery figure')];
+const figs = [...document.querySelectorAll('.gallery figure:not(.tour-tile)')];
 const empty = document.querySelector('.gallery-empty');
 const box = document.querySelector('.lightbox');
 const big = box?.querySelector('img');
