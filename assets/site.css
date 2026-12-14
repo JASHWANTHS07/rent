@@ -1,7 +1,7 @@
 @import url("https://fonts.googleapis.com/css2?family=Marcellus&family=Figtree:wght@400;500;600&display=swap");
 
 :root {
-  --plaster: #ECEEEA;
+  --plaster: #F1F2EE;
   --paper: #F7F8F5;
   --ink: #1C2320;
   --muted: #59635E;
@@ -19,7 +19,7 @@ body {
   margin: 0;
   background: var(--plaster);
   color: var(--ink);
-  font: 400 1.0625rem/1.6 var(--body);
+  font: 400 1.0625rem/1.7 var(--body);
   -webkit-font-smoothing: antialiased;
 }
 img { display: block; max-width: 100%; }
@@ -27,12 +27,12 @@ a { color: inherit; }
 :focus-visible { outline: 3px solid var(--brass); outline-offset: 3px; }
 
 h1, h2, h3 { font-family: var(--display); font-weight: 400; line-height: 1.15; margin: 0; }
-h2 { font-size: clamp(1.9rem, 4vw, 2.6rem); }
+h2 { font-size: clamp(2rem, 4.2vw, 2.9rem); letter-spacing: .01em; }
 p { margin: 0 0 1em; }
 
 .wrap { width: var(--wrap); margin-inline: auto; }
-.section { padding-block: clamp(3.5rem, 8vw, 6rem); }
-.section > .wrap > h2 { margin-bottom: 2rem; }
+.section { padding-block: clamp(4rem, 9vw, 7rem); }
+.section > .wrap > h2 { margin-bottom: 2.25rem; }
 
 /* ---------- Nameplate: the signature element ---------- */
 .plate {
@@ -93,6 +93,23 @@ p { margin: 0 0 1em; }
 .hero .back:hover { background: rgba(0,0,0,.45); }
 .hero .plate { animation: settle .9s cubic-bezier(.2,.7,.2,1) both .15s; }
 @keyframes settle { from { opacity: 0; transform: translateY(14px) rotate(-1.2deg); } }
+
+/* ---------- Intro: details left, portrait photo right ---------- */
+.intro { padding-block: clamp(1.5rem, 4vw, 3rem) clamp(3rem, 7vw, 5rem); }
+.intro-grid { display: grid; grid-template-columns: 1.1fr .9fr; gap: clamp(2rem, 6vw, 5.5rem); align-items: center; }
+.intro-text { display: flex; flex-direction: column; align-items: flex-start; gap: 1.5rem; }
+.back-link { color: var(--muted); text-decoration: none; font-size: .95rem; margin-bottom: clamp(1rem, 4vw, 3rem); }
+.back-link:hover { color: var(--ink); text-decoration: underline; }
+.intro .plate { animation: settle .9s cubic-bezier(.2,.7,.2,1) both .15s; }
+.intro-lead { font-size: 1.2rem; color: var(--muted); max-width: 40ch; margin: 0; }
+.intro-price { font-family: var(--display); font-size: 2.4rem; color: var(--plate); margin: 0; line-height: 1; }
+.intro-price small { font-family: var(--body); font-size: 1rem; color: var(--muted); }
+.intro .actions { display: flex; flex-wrap: wrap; gap: .75rem; }
+.intro-photo {
+  width: 100%; aspect-ratio: 3 / 4; max-height: 82vh; object-fit: cover;
+  border-radius: 200px 200px 6px 6px; /* arched, like a doorway */
+  box-shadow: 0 30px 60px -30px rgba(28,35,32,.45);
+}
 
 /* ---------- Key facts ---------- */
 .facts { background: var(--paper); border-bottom: 1px solid var(--line); }
@@ -169,6 +186,7 @@ a.option:hover { border-color: var(--plate); }
 
 /* ---------- Terms list ---------- */
 .rules { margin: 0; padding-left: 1.2rem; max-width: 62ch; }
+.rules-lead { max-width: 62ch; color: var(--muted); }
 .rules li { margin-bottom: .7rem; padding-left: .3rem; }
 .rules li::marker { color: var(--brass); }
 .gallery button { all: unset; display: block; width: 100%; height: 100%; cursor: zoom-in; }
@@ -210,13 +228,15 @@ a.option:hover { border-color: var(--plate); }
 .btn {
   display: inline-flex; align-items: center; gap: .5rem;
   font: 600 1rem var(--body); text-decoration: none;
-  padding: .85rem 1.4rem; border-radius: 999px;
-  border: 1.5px solid currentColor; color: var(--ink);
+  padding: .9rem 1.5rem; border-radius: 4px;
+  border: 1px solid currentColor; color: var(--ink); letter-spacing: .01em;
   transition: background .2s, color .2s;
 }
 .btn:hover { background: var(--ink); color: var(--paper); }
-.btn.solid { background: var(--brass-light); color: var(--plate); border-color: var(--brass-light); }
-.btn.solid:hover { background: #fff; border-color: #fff; }
+.btn.solid { background: var(--plate); color: #fff; border-color: var(--plate); }
+.contact .btn.solid { background: var(--brass-light); color: var(--plate); border-color: var(--brass-light); }
+.btn.solid:hover { background: var(--ink); border-color: var(--ink); }
+.contact .btn.solid:hover { background: #fff; border-color: #fff; color: var(--plate); }
 .btn.light { color: var(--brass-light); }
 .btn.light:hover { background: var(--brass-light); color: var(--plate); }
 
@@ -239,12 +259,30 @@ footer .wrap { display: flex; justify-content: space-between; flex-wrap: wrap; g
 .houses .plate .plate-name { font-size: clamp(2.2rem, 5vw, 3.2rem); }
 .houses .plate:hover { transform: translateY(-3px); box-shadow: 0 1px 0 rgba(255,255,255,.15) inset, 0 26px 44px -18px rgba(0,0,0,.6); }
 
+/* ---------- Phone call bar ---------- */
+.callbar { display: none; }
+
 /* ---------- Responsive ---------- */
 @media (max-width: 760px) {
   .gallery { grid-template-columns: repeat(2, 1fr); }
   .units li { grid-template-columns: 1fr 1fr; row-gap: .4rem; }
   .status { justify-self: start; }
   .about-grid, .location-grid { grid-template-columns: 1fr; }
+  .intro-grid { grid-template-columns: 1fr; }
+  .intro-photo { order: -1; max-height: 60vh; border-radius: 140px 140px 6px 6px; }
+  .back-link { margin-bottom: 0; }
+  .callbar {
+    display: grid; grid-template-columns: 1fr 1fr; gap: .5rem;
+    position: fixed; inset: auto 0 0 0; z-index: 10;
+    padding: .6rem .75rem calc(.6rem + env(safe-area-inset-bottom));
+    background: rgba(247,248,245,.94); backdrop-filter: blur(8px); border-top: 1px solid var(--line);
+  }
+  .callbar a {
+    text-align: center; text-decoration: none; font-weight: 600; padding: .8rem; border-radius: 4px;
+    background: var(--plate); color: #fff;
+  }
+  .callbar a + a { background: transparent; color: var(--ink); border: 1px solid var(--ink); }
+  body:has(.callbar) { padding-bottom: 4.5rem; }
   .facts div { border-left: 0; padding-left: 0; }
   .plate { padding: 1.1rem 2rem 1rem; }
 }
