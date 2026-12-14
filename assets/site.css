@@ -122,7 +122,7 @@ p { margin: 0 0 1em; }
 .facts div:first-child { border-left: 0; padding-left: 0; }
 .facts dt { color: var(--muted); font-size: .9rem; }
 .facts dd { margin: 0; font-family: var(--display); font-size: 1.6rem; line-height: 1.25; }
-.facts .rent dd { color: var(--plate); font-size: 2rem; }
+.facts .rent dd { color: var(--plate); }
 
 /* ---------- Gallery ---------- */
 .gallery {
@@ -152,9 +152,10 @@ html { scroll-behavior: smooth; }
 .option-price small { font-family: var(--body); font-size: .95rem; color: var(--muted); }
 .option-status { list-style: none; margin: 0; padding: 0; display: grid; gap: .5rem; }
 .option-status li { display: flex; align-items: center; gap: .6rem; flex-wrap: wrap; }
-.option .btn { align-self: flex-start; margin-top: auto; }
-a.option:hover .btn { background: var(--ink); color: var(--paper); }
-a.option:hover { border-color: var(--plate); }
+.option .btn { align-self: flex-start; margin-top: auto; background: var(--plate); color: #fff; border-color: var(--plate); }
+a.option:hover .btn { background: var(--brass); border-color: var(--brass); color: var(--ink); }
+a.option { transition: border-color .2s, box-shadow .2s; }
+a.option:hover { border-color: var(--brass); box-shadow: 0 18px 40px -24px rgba(37,49,34,.45); }
 
 .option.booked { color: var(--muted); background: transparent; border-style: dashed; }
 .option.booked .option-price { color: var(--muted); }
@@ -211,6 +212,7 @@ a.option:hover { border-color: var(--plate); }
 .about-grid { display: grid; grid-template-columns: 1.4fr 1fr; gap: clamp(2rem, 6vw, 5rem); }
 .about-grid .prose { max-width: 62ch; }
 .about-grid h3 { font-size: 1.35rem; margin-bottom: 1rem; }
+.about-grid h2, .location-grid h2 { margin-bottom: 1.25rem; }
 .amenities { list-style: none; margin: 0; padding: 0; }
 .amenities li { padding: .55rem 0 .55rem 1.5rem; border-bottom: 1px solid var(--line); position: relative; }
 .amenities li::before {
