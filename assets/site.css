@@ -296,3 +296,27 @@ footer .wrap { display: flex; justify-content: space-between; flex-wrap: wrap; g
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; }
 }
+
+/* ---------- Coloured section backgrounds ---------- */
+.intro { background: var(--plate); color: #EEF1F1; padding-top: clamp(2rem, 5vw, 4rem); }
+.intro .back-link { color: var(--line); }
+.intro .back-link:hover { color: #fff; }
+.intro-lead { color: #C9D0D1; }
+.intro-price { color: var(--brass); }
+.intro-price small { color: var(--line); }
+.intro .plate { background: var(--brass); color: var(--plate); outline-color: var(--plate); }
+.intro .plate-sub { color: var(--plate); }
+.intro .plate::before, .intro .plate::after { background: radial-gradient(circle at 35% 35%, #5B6A55, var(--plate) 70%); }
+.intro .btn.solid { background: var(--brass); border-color: var(--brass); color: var(--plate); }
+.intro .btn.solid:hover { background: #fff; border-color: #fff; }
+.intro .btn:not(.solid) { color: #EEF1F1; }
+.intro .btn:not(.solid):hover { background: #EEF1F1; color: var(--plate); }
+.intro-photo { box-shadow: 0 30px 60px -20px rgba(0,0,0,.6); }
+
+.facts { background: var(--brass); border-bottom: 0; }
+.facts dt { color: var(--plate); opacity: .75; }
+.facts dd, .facts .rent dd { color: var(--plate); }
+.facts div { border-left-color: rgba(37,49,34,.25); }
+
+.tone-gray { background: #B6BFC1; --muted: #36413B; --line: #95A0A2; }
+.tone-gray .option, .tone-gray .gallery figure { box-shadow: 0 18px 40px -28px rgba(37,49,34,.6); }
