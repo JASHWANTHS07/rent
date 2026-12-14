@@ -121,6 +121,37 @@ p { margin: 0 0 1em; }
 }
 .tour { display: block; max-width: 100%; max-height: 80vh; margin-bottom: 1.25rem; border-radius: 4px; background: var(--ink); }
 
+/* ---------- Options (1BHK / 1RK) ---------- */
+html { scroll-behavior: smooth; }
+.options { display: grid; grid-template-columns: repeat(auto-fit, minmax(18rem, 1fr)); gap: 1.25rem; }
+.option {
+  display: flex; flex-direction: column; text-decoration: none; color: inherit;
+  background: var(--paper); border: 1px solid var(--line); border-radius: 8px; overflow: hidden;
+}
+.option img, .option-blank { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; object-position: center 40%; }
+.option-body { padding: 1.4rem 1.5rem 1.6rem; display: flex; flex-direction: column; gap: .8rem; flex: 1; }
+.option h3 { font-size: 2.2rem; }
+.option-body p { margin: 0; }
+.option-price { font-family: var(--display); font-size: 1.6rem; color: var(--plate); }
+.option-price small { font-family: var(--body); font-size: .95rem; color: var(--muted); }
+.option-status { list-style: none; margin: 0; padding: 0; display: grid; gap: .5rem; }
+.option-status li { display: flex; align-items: center; gap: .6rem; flex-wrap: wrap; }
+.option .btn { align-self: flex-start; margin-top: auto; }
+a.option:hover .btn { background: var(--ink); color: var(--paper); }
+a.option:hover { border-color: var(--plate); }
+
+.option.booked { color: var(--muted); background: transparent; border-style: dashed; }
+.option.booked .option-price { color: var(--muted); text-decoration: line-through; }
+.option-blank {
+  display: grid; place-items: center;
+  background: repeating-linear-gradient(-45deg, #E2E5E0 0 12px, #E9ECE7 12px 24px);
+}
+.stamp {
+  font-family: var(--display); font-size: clamp(1.6rem, 4vw, 2.2rem); color: #9A3B2E;
+  border: 3px double #9A3B2E; border-radius: 6px; padding: .3rem 1.1rem;
+  transform: rotate(-8deg); opacity: .85;
+}
+
 /* ---------- Homes in the building ---------- */
 .units { list-style: none; margin: 0; padding: 0; border-top: 1.5px solid var(--ink); }
 .units li {
