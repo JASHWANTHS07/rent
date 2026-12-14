@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dodda: house for rent</title>
+  <meta name="description" content="House for rent at Dodda. Photos, rent, terms and how to arrange a visit.">
+  <link rel="stylesheet" href="../assets/site.css">
+  <style>:root { --plate: #2E3A6B; }</style>
+</head>
+<body>
+
+<!--
+  EDIT ME: everything marked [ ] below is placeholder text.
+  Photos go in dodda/photos/: hero.jpg (big top photo) and 1.jpg ... 8.jpg (gallery).
+  Missing photos are hidden automatically.
+-->
+
+<section class="hero">
+  <img class="hero-img" src="photos/hero.jpg" alt="" onerror="this.remove()">
+  <a class="back" href="../">All houses</a>
+  <div class="wrap">
+    <h1 class="plate">
+      <span class="plate-name">Dodda</span>
+      <span class="plate-sub">[2 BHK independent house, locality]</span>
+    </h1>
+  </div>
+</section>
+
+<section class="facts">
+  <dl class="wrap">
+    <div class="rent"><dt>Monthly rent</dt><dd>[₹00,000]</dd></div>
+    <div><dt>Deposit</dt><dd>[₹0,00,000]</dd></div>
+    <div><dt>Bedrooms</dt><dd>[2]</dd></div>
+    <div><dt>Bathrooms</dt><dd>[2]</dd></div>
+    <div><dt>Built-up area</dt><dd>[0,000 sq ft]</dd></div>
+    <div><dt>Available from</dt><dd>[1 Jan 2027]</dd></div>
+  </dl>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <h2>Photos</h2>
+    <div class="gallery">
+      <figure><button type="button"><img src="photos/1.jpg" alt="Living room" loading="lazy"></button></figure>
+      <figure><button type="button"><img src="photos/2.jpg" alt="Kitchen" loading="lazy"></button></figure>
+      <figure><button type="button"><img src="photos/3.jpg" alt="Bedroom" loading="lazy"></button></figure>
+      <figure><button type="button"><img src="photos/4.jpg" alt="Bathroom" loading="lazy"></button></figure>
+      <figure><button type="button"><img src="photos/5.jpg" alt="Second bedroom" loading="lazy"></button></figure>
+      <figure><button type="button"><img src="photos/6.jpg" alt="Outside the house" loading="lazy"></button></figure>
+      <figure><button type="button"><img src="photos/7.jpg" alt="Photo 7" loading="lazy"></button></figure>
+      <figure><button type="button"><img src="photos/8.jpg" alt="Photo 8" loading="lazy"></button></figure>
+    </div>
+    <p class="gallery-empty" hidden>Photos are on their way. Message on WhatsApp and we'll send them over.</p>
+  </div>
+</section>
+
+<section class="section about">
+  <div class="wrap about-grid">
+    <div class="prose">
+      <h2>About the house</h2>
+      <p>[A few sentences about the house: how it feels to live in, which way it faces, how much light it gets, the floor it's on, and whether it's quiet.]</p>
+      <p>[Who it suits best, for example a small family or working professionals.]</p>
+      <div class="terms">
+        <h3>Terms</h3>
+        <p>[Lease length, notice period, maintenance charges, pets, and whether bachelors or families are preferred.]</p>
+      </div>
+    </div>
+    <div>
+      <h3>What's included</h3>
+      <ul class="amenities">
+        <li>[Covered car parking]</li>
+        <li>[24-hour water supply]</li>
+        <li>[Power backup]</li>
+        <li>[Modular kitchen]</li>
+        <li>[Wardrobes in bedrooms]</li>
+        <li>[Balcony]</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap location-grid">
+    <div>
+      <h2>Location</h2>
+    </div>
+    <div>
+      <p class="address">[House number, street,<br>Locality, City PIN]</p>
+      <p>[Nearby: schools, hospital, bus stop or metro, supermarket, and the time to reach them.]</p>
+      <a class="btn" href="https://www.google.com/maps/search/?api=1&query=[address]" target="_blank" rel="noopener">Open in Google Maps</a>
+    </div>
+  </div>
+</section>
+
+<section class="section contact" id="contact">
+  <div class="wrap">
+    <h2>Arrange a visit</h2>
+    <p>Call or send a WhatsApp message with a day and time that suits you, and we'll show you around.</p>
+    <div class="actions">
+      <a class="btn solid" href="https://wa.me/910000000000?text=Hi%2C%20I%27m%20interested%20in%20the%20Dodda%20house%20for%20rent.">Message on WhatsApp</a>
+      <a class="btn light" href="tel:+910000000000">Call [+91 00000 00000]</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span>Dodda, offered directly by the owner.</span>
+    <a href="../">See all houses</a>
+  </div>
+</footer>
+
+<dialog class="lightbox" aria-label="Photo viewer">
+  <img src="" alt="">
+  <div class="lightbox-bar">
+    <span><button type="button" data-prev>Previous</button> <button type="button" data-next>Next</button></span>
+    <button type="button" data-close>Close</button>
+  </div>
+</dialog>
+
+<script src="../assets/site.js"></script>
+</body>
+</html>
